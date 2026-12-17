@@ -10,3 +10,4 @@ Features:
 - Summary box — Paid (1), Pending (3), Overdue (2), Total Invoices (6), Total Amount (14,100)
 - Conditional formatting — Green Paid, Yellow Pending, Red Overdue
 - Chart — Invoice Status Summary
+<img width="600" height="371" alt="Summary" src="https://github.com/user-attachments/assets/26436f2d-99f8-48c1-82f6-27b8f4c37f84" />
